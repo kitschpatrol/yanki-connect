@@ -9,6 +9,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [5.3.4] - 2026-12-06
+
+### Maintenance
+
+- The development toolchain now uses pnpm 12.26.0 and raises the minimum versions for Playwright to 1.65.2, `tsdown` to 0.23.8, `@kitschpatrol/chagent` to 0.9.0, and Vitest and its browser and coverage packages to 5.1.2 (Vitest update in [#19](https://github.com/kitschpatrol/yanki-connect/pull/19)).
+- The CI, compatibility testing, and dependency update workflows now use `actions/setup-node` v7.2.0. GitHub Actions pins are also updated for release notes, release publishing, repository metadata sync, and automated dependency update pull requests.
+
 ## [5.3.3] - 2026-11-23
 
 ### Documentation
@@ -852,3 +859,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [5.3.1]: https://github.com/kitschpatrol/yanki-connect/compare/v5.3.0...v5.3.1
 [5.3.2]: https://github.com/kitschpatrol/yanki-connect/compare/v5.3.1...v5.3.2
 [5.3.3]: https://github.com/kitschpatrol/yanki-connect/compare/v5.3.2...v5.3.3
+[5.3.4]: https://github.com/kitschpatrol/yanki-connect/compare/v5.3.3...v5.3.4
