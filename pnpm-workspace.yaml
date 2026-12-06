@@ -1,3 +1,8 @@
+overrides:
+  # Remove once tinyexec stops quoting bare command names for cmd.exe, which
+  # breaks .cmd shims on Windows (publint's `pnpm pack` in CI).
+  # https://github.com/tinylibs/tinyexec/issues/207
+  tinyexec: 1.4.0
 peerDependencyRules:
   allowedVersions:
     # Remove once the installed version declares ESLint 10 support.
