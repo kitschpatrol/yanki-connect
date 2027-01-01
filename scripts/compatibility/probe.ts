@@ -1585,7 +1585,7 @@ export async function probe(options: ProbeOptions = {}): Promise<ProbeReport> {
 					headers: { ...init?.headers, connection: 'close' },
 					signal: AbortSignal.timeout(timeout),
 				})
-				// eslint-disable-next-line ts/no-restricted-types -- AnkiConnect responses use JSON null.
+				// eslint-disable-next-line unicorn/no-null -- AnkiConnect responses use JSON null.
 				const body = (await response.clone().json()) as { error: null | string; result: unknown }
 				// A busy rejection did nothing, so wait for the running operation and resend.
 				if (body.error === BUSY_ERROR && Date.now() - start < POLL_TIMEOUT) {

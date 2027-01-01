@@ -45,8 +45,8 @@ export type YankiConnectOptions = {
 	 *   might introduce significant latency on the first launch. If Anki still
 	 *   can't be reached after repeated launch attempts, the request throws an
 	 *   `AnkiConnectUnreachableError`.
-	 * - `false` will never attempt to open Anki. Requests will fail until something
-	 *   or someone else opens the Anki app.
+	 * - `false` will never attempt to open Anki. Requests will fail until
+	 *   something or someone else opens the Anki app.
 	 * - `immediately` is a special option that will open Anki when the client is
 	 *   instantiated.
 	 *
@@ -1359,8 +1359,9 @@ export class YankiConnect {
 		 * - `duplicateScopeOptions.checkChildren` will change whether or not
 		 *   duplicate cards are checked in child decks. The default value is
 		 *   `false`.
-		 * - `duplicateScopeOptions.checkAllModels` specifies whether duplicate checks
-		 *   are performed across all note types. The default value is `false`.
+		 * - `duplicateScopeOptions.checkAllModels` specifies whether duplicate
+		 *   checks are performed across all note types. The default value is
+		 *   `false`.
 		 *
 		 * Deck-scoped and `checkAllModels` checks skip Anki's cloze validation, so
 		 * they accept a cloze note without a deletion, except in AnkiConnect
@@ -1461,8 +1462,8 @@ export class YankiConnect {
 		 * Accepts an object which defines parameters for a candidate note (see
 		 * `addNote`) and returns an object with fields `canAdd` and `error`.
 		 *
-		 * - `canAdd` indicates whether or not the parameters could be used to create
-		 *   a new note.
+		 * - `canAdd` indicates whether or not the parameters could be used to
+		 *   create a new note.
 		 * - `error` contains an explanation of why the note cannot be added.
 		 *
 		 * Media entries may omit `fields` from 25.11.2.0 on Anki 23.10 or later.

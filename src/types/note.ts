@@ -1,4 +1,4 @@
-/* eslint-disable ts/no-restricted-types */
+/* eslint-disable unicorn/no-null */
 
 import type { Request } from './shared'
 
@@ -64,8 +64,7 @@ export type NoteRequests =
 			6,
 			{
 				/**
-				 * `false` removes the tags instead, like `removeTags`. Defaults to
-				 * `true`.
+				 * `false` removes the tags instead, like `removeTags`. Defaults to `true`.
 				 */
 				add?: boolean
 				notes: number[]
@@ -237,9 +236,9 @@ export type NoteRequests =
 					modelName: string
 					/**
 					 * Replaces the note's tags. Omitted or null clears tags, except in
-					 * AnkiConnect 26.10.11.0 through 26.10.14.0, where omission preserves
-					 * them. Pass the existing tags explicitly to keep them across
-					 * releases. Explicit null requires AnkiConnect 26.10.14.0.
+					 * AnkiConnect 26.10.11.0 through 26.10.14.0, where omission preserves them.
+					 * Pass the existing tags explicitly to keep them across releases. Explicit
+					 * null requires AnkiConnect 26.10.14.0.
 					 */
 					tags?: null | string[]
 				}
