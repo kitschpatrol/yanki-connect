@@ -181,9 +181,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-overrides:
-  tinyexec: 1.4.0
-
 importers:
 
   .:
@@ -5684,8 +5681,8 @@ packages:
     resolution: {integrity: sha512-0VTuwLCnhglnPcrN1N4QAE2OIjYP25YJy6/o5YEYG6I9vrJ+z60WX4tLgozOyxo4M5P0XwLO/SnwPfH+mlR/Yg==}
     engines: {node: '>=20.0.0'}
 
-  tinyexec@1.4.0:
-    resolution: {integrity: sha512-PV6lIcJQh57aFeJDwx16JNHmgFRh5xguzallrDW1qe8nAghYgr5MKz2K5k7wEyV/ygZhdnIAP8+HZSarHPBCsg==}
+  tinyexec@1.6.0:
+    resolution: {integrity: sha512-0NVlXz0MHQ2c6UkCEgasj3w0M8hMj3KBF1Gy35yH0yJtOowfcoRj3pei9jZYJz5a4Z4MMLL/S7/5d2Tg0fX4Cw==}
     engines: {node: '>=18'}
 
   tinyglobby@0.2.17:
@@ -7970,7 +7967,7 @@ snapshots:
 
   '@publint/pack@0.1.7':
     dependencies:
-      tinyexec: 1.4.0
+      tinyexec: 1.6.0
 
   '@quansync/fs@1.1.0':
     dependencies:
@@ -8697,7 +8694,7 @@ snapshots:
       cac: 7.1.1
       jsonc-parser: 3.3.1
       package-manager-detector: 1.11.0
-      tinyexec: 1.4.0
+      tinyexec: 1.6.0
       tinyglobby: 0.2.17
       unconfig: 7.5.0
       verkit: 0.4.1
@@ -9950,7 +9947,7 @@ snapshots:
       fd-package-json: 2.0.0
       package-manager-detector: 1.11.0
       parse-standard-args: 0.6.0
-      tinyexec: 1.4.0
+      tinyexec: 1.6.0
       zod: 4.6.7
 
   fs-extra@11.4.1:
@@ -10968,7 +10965,7 @@ snapshots:
       semver: 7.8.6
       smol-toml: 1.9.1
       string-ts: 2.4.0
-      tinyexec: 1.4.0
+      tinyexec: 1.6.0
       tinyglobby: 0.2.17
       unified: 11.0.6
       updates: 20.1.1
@@ -12809,7 +12806,7 @@ snapshots:
 
   tinybench@6.2.6: {}
 
-  tinyexec@1.4.0: {}
+  tinyexec@1.6.0: {}
 
   tinyglobby@0.2.17:
     dependencies:
@@ -12893,7 +12890,7 @@ snapshots:
       picomatch: 4.0.7
       rolldown: 1.6.0
       rolldown-plugin-dts: 0.31.3(rolldown@1.6.0)(typescript@6.0.3)
-      tinyexec: 1.4.0
+      tinyexec: 1.6.0
       tinyglobby: 0.2.17
       tinyps: 0.5.2
       unconfig-core: 7.5.0
@@ -13241,7 +13238,7 @@ snapshots:
       picomatch: 4.0.7
       std-env: 4.3.0
       tinybench: 6.2.6
-      tinyexec: 1.4.0
+      tinyexec: 1.6.0
       tinyglobby: 0.2.17
       vite: 8.4.6(@types/node@22.12.0)(jiti@2.7.0)(yaml@2.9.1)
       why-is-node-running: 3.2.1
