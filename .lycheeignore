@@ -1,5 +1,6 @@
 # Lingers in the AnkiConnect fixtures' addons21/2055492159/config.md
 https://foosoft.net/projects/anki-connect/
 
-# Ignore fragment URLs on SourceHut.
-^https?://git\.sr\.ht/.*#
+# SourceHut's bot protection rejects link checkers with varying status codes
+# (418, 420, 502), though the pages load in a browser.
+^https?://git\.sr\.ht/
