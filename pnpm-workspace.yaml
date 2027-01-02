@@ -1,6 +1,7 @@
 overrides:
-  # Remove once tinyexec stops quoting bare command names for cmd.exe, which
-  # breaks .cmd shims on Windows (publint's `pnpm pack` in CI).
+  # tinyexec 1.5.0 quoted bare command names for cmd.exe, which breaks .cmd
+  # shims on Windows (publint's `pnpm pack` in CI). 1.5.1 ships the upstream
+  # fix; remove this pin once Windows CI passes without it.
   # https://github.com/tinylibs/tinyexec/issues/207
   tinyexec: 1.4.0
 peerDependencyRules:

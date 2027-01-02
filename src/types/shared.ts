@@ -1,4 +1,4 @@
-/* eslint-disable ts/no-restricted-types */
+/* eslint-disable unicorn/no-null */
 
 import type { CardRequests } from './card'
 import type { DeckRequests } from './deck'

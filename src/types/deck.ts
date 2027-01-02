@@ -49,7 +49,7 @@ type DeckConfig = {
 }
 
 type FilteredDeckConfig = {
-	// eslint-disable-next-line ts/no-restricted-types -- Unused filtered-deck delays are JSON null.
+	// eslint-disable-next-line unicorn/no-null -- Unused filtered-deck delays are JSON null.
 	delays?: null | number[]
 	dyn: 1
 	id: number
