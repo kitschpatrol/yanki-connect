@@ -9,6 +9,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [5.3.5] - 2027-01-01
+
+### Maintenance
+
+- The development toolchain now uses pnpm 12.31.0 and `ts-morph` 29.1.1, with updates to Playwright, `tsdown`, `@arethetypeswrong/cli`, `@kitschpatrol/chagent`, and `@kitschpatrol/shared-config` ([#21](https://github.com/kitschpatrol/yanki-connect/pull/21)).
+- A temporary `tinyexec` 1.4.0 pin addressed a `pnpm pack` failure in publint on Windows CI ([#20](https://github.com/kitschpatrol/yanki-connect/pull/20)). The pin was removed after the upstream fix shipped.
+- ESLint exceptions for AnkiConnect's JSON `null` values now use `unicorn/no-null`. The pnpm workspace also moves the ESLint 10 exception for `eslint-plugin-jsx-a11y` 6 to the `:peer` override syntax.
+- The license copyright notice now covers 2024–2027 to satisfy repository lint checks.
+- Link checks now skip all `git.sr.ht` URLs because SourceHut's bot protection rejects requests from lychee.
+- The GitHub release workflow now uses `git merge-base --is-ancestor` to verify that the tagged commit is on the default branch. GitHub Actions pins are also updated for release notes and automated dependency update pull requests.
+
 ## [5.3.4] - 2026-12-06
 
 ### Maintenance
@@ -860,3 +871,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [5.3.2]: https://github.com/kitschpatrol/yanki-connect/compare/v5.3.1...v5.3.2
 [5.3.3]: https://github.com/kitschpatrol/yanki-connect/compare/v5.3.2...v5.3.3
 [5.3.4]: https://github.com/kitschpatrol/yanki-connect/compare/v5.3.3...v5.3.4
+[5.3.5]: https://github.com/kitschpatrol/yanki-connect/compare/v5.3.4...v5.3.5
